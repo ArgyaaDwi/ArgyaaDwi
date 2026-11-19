@@ -1,6 +1,13 @@
 <h1 align="center">Hi, I'm Argya 👋</h1>
 <h3 align="center">Software Engineer | Fullstack Developer | IoT & Embedded Systems</h3>
-<h4 align="center">Reach me at **ferdinandargya@gmail.com** or [LinkedIn](https://linkedin.com/in/argya-dwi/)</h3>
+<p align="center">
+  <a href="mailto:ferdinandargya@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://linkedin.com/in/argya-dwi/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F6DE1&center=true&vCenter=true&width=600&lines=Building+with+Laravel+%2B+React;Hala+Madrid+%E2%9A%BD" alt="Typing SVG" />
