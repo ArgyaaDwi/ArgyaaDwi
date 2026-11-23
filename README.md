@@ -5,10 +5,6 @@
   <a href="https://linkedin.com/in/argya-dwi/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F6DE1&center=true&vCenter=true&width=600&lines=Building+with+Laravel+%2B+React;Hala+Madrid+%E2%9A%BD" alt="Typing SVG" />
-</p>
-
 ---
 
 ### - Tech Stack
